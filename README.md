@@ -1,14 +1,14 @@
-\# AI Quality Audit – Desafio Gilded Rose  
+# AI Quality Audit – Desafio Gilded Rose  
 
 
 
-\## Visão Geral
+## Visão Geral
 
 Este projeto integra o desafio AI Quality Audit, uma atividade cujo objetivo é testar, analisar e auditar código gerado por modelos de linguagem. A proposta consiste em orientar uma IA para criar testes, refatorar o código legado Gilded Rose e depois realizar uma auditoria técnica rigorosa para validar a qualidade do resultado utilizando ferramentas e métricas profissionais.
 
 
 
-\## Objetivo do Trabalho
+## Objetivo do Trabalho
 
 O trabalho simula um cenário de 2025 em que profissionais de QA atuam como Auditores de Qualidade, avaliando criticamente a produção de IAs generativas.  
 
@@ -16,21 +16,21 @@ Este repositório reúne o código analisado, a refatoração criada, os testes 
 
 
 
-\## O Que Foi Feito
+## O Que Foi Feito
 
 
 
-\### 1. Engenharia de Prompt e Interação com IA
+### 1. Engenharia de Prompt e Interação com IA
 
 Foram elaborados prompts específicos para:
 
-\- Criar uma suíte de testes com alta cobertura.
+- Criar uma suíte de testes com alta cobertura.
 
-\- Refatorar o código original alinhado a princípios de Clean Code.
+- Refatorar o código original alinhado a princípios de Clean Code.
 
-\- Criar cenários de BDD.
+- Criar cenários de BDD.
 
-\- Explorar diferentes técnicas de prompting para verificar impacto no resultado.
+- Explorar diferentes técnicas de prompting para verificar impacto no resultado.
 
 
 
@@ -38,35 +38,35 @@ Todos os prompts utilizados foram registrados para fins de auditoria e apresenta
 
 
 
-\### 2. Auditoria de Qualidade
+### 2. Auditoria de Qualidade
 
 
 
-\#### Cobertura de Código
+#### Cobertura de Código
 
 Ferramentas como Istanbul ou JaCoCo foram usadas para verificar a cobertura de todos os caminhos lógicos do código refatorado.
 
 
 
-\#### Teste de Mutação
+#### Teste de Mutação
 
 Ferramentas como Stryker ou Pitest foram utilizadas para avaliar a robustez dos testes criados pela IA, verificando a proporção de mutantes eliminados.
 
 
 
-\#### Análise Estática (SonarQube)
+#### Análise Estática (SonarQube)
 
 O relatório inclui:
 
-\- 1 ocorrência de segurança (Rating E)
+- 1 ocorrência de segurança (Rating E)
 
-\- 1 ocorrência de confiabilidade (Rating C)
+- 1 ocorrência de confiabilidade (Rating C)
 
-\- 8 ocorrências de manutenibilidade (Rating A)
+- 8 ocorrências de manutenibilidade (Rating A)
 
-\- Cobertura zero
+- Cobertura zero
 
-\- Zero duplicações
+- Zero duplicações
 
 
 
@@ -74,31 +74,31 @@ Também foram identificados smells de código, condições negadas desnecessári
 
 
 
-\#### Análise Crítica
+#### Análise Crítica
 
 Foi elaborado um parecer sobre:
 
-\- Pontos de falha da IA
+- Pontos de falha da IA
 
-\- Fragilidade dos testes
+- Fragilidade dos testes
 
-\- Trechos que requereram intervenção manual
+- Trechos que requereram intervenção manual
 
-\- Aderência do comportamento original após a refatoração  
+- Aderência do comportamento original após a refatoração  
 
 
 
-\### 3. Entrega em Vídeo
+### 3. Entrega em Vídeo
 
 O vídeo produzido pelo grupo apresenta:
 
-\- A combinação selecionada (linguagem + modelo de IA)
+- A combinação selecionada (linguagem + modelo de IA)
 
-\- Todos os prompts utilizados
+- Todos os prompts utilizados
 
-\- Execução e visualização das ferramentas de análise
+- Execução e visualização das ferramentas de análise
 
-\- A avaliação crítica final dos resultados obtidos
+- A avaliação crítica final dos resultados obtidos
 
 
 
@@ -106,7 +106,7 @@ O vídeo produzido pelo grupo apresenta:
 
 
 
-\## Estrutura do Repositório
+## Estrutura do Repositório
 
 
 
@@ -136,23 +136,23 @@ Descrição dos diretórios:
 
 
 
-\- \*\*docs/\*\*  
+- **docs/**  
 
 &nbsp; Contém relatórios, documentação, prompts e registros de auditoria.
 
 
 
-\- \*\*src/js-jest/\*\*  
+- **src/js-jest/**  
 
 &nbsp; Projeto configurado com Jest para testes:
 
-&nbsp; - \*\*src/\*\* — código analisado
+&nbsp; - **src/** — código analisado
 
-&nbsp; - \*\*test/\*\* — testes gerados pela IA e testes complementares
+&nbsp; - **test/** — testes gerados pela IA e testes complementares
 
 
 
-\- \*\*src/js-refactored/\*\*  
+- **src/js-refactored/**  
 
 &nbsp; Contém a versão refatorada do Gilded Rose gerada e ajustada após o processo de auditoria.
 
@@ -162,7 +162,7 @@ Descrição dos diretórios:
 
 
 
-\## Veredito do Projeto
+## Veredito do Projeto
 
 A IA demonstrou capacidade de gerar código e testes rapidamente, porém não garantiu qualidade plena.  
 
@@ -178,17 +178,17 @@ A análise estática confirmou problemas de manutenibilidade e confiabilidade, r
 
 
 
-\## Entrega Final
+## Entrega Final
 
 O vídeo reúne:
 
-\- Geração e refatoração via IA
+- Geração e refatoração via IA
 
-\- Evidências das métricas
+- Evidências das métricas
 
-\- Relatórios analisados
+- Relatórios analisados
 
-\- Comentários críticos sobre a qualidade do que foi produzido
+- Comentários críticos sobre a qualidade do que foi produzido
 
 
 
