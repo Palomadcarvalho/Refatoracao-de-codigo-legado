@@ -1,0 +1,23 @@
+{
+  "$schema": "./node_modules/@stryker-mutator/core/schema/stryker-schema.json",
+  "packageManager": "npm",
+  "reporters": ["html", "clear-text", "progress", "dashboard"],
+  "testRunner": "jest",
+  "jest": {
+    "configFile": "package.json"
+  },
+  "coverageAnalysis": "perTest",
+  "mutate": [
+    "src/**/*.js",
+    "!src/**/*.test.js"
+  ],
+  "thresholds": {
+    "high": 90,
+    "low": 70,
+    "break": 60
+  },
+  "checkers": ["typescript"],
+  "disableTypeChecks": "**/*.js",
+  "incremental": true,
+  "incrementalFile": ".stryker-tmp/incremental.json"
+}

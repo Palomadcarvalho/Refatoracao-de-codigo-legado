@@ -1,8 +1,87 @@
-# AI Quality Audit – Desafio Gilded Rose  
+# 🎯 Gilded Rose - AI Quality Audit
 
+## 📚 Visão Geral do Projeto
 
+Este projeto faz parte do **Desafio Gilded Rose** para a disciplina de Teste e Qualidade de Software. O objetivo é auditar código gerado/refatorado por Inteligência Artificial, aplicando técnicas avançadas de validação de qualidade.
 
-## Visão Geral
+### 🎓 Contexto Acadêmico
+- **Disciplina:** Teste e Qualidade de Software
+- **Semestre:** 6º
+- **Professor:** Cleiton
+- **Data:** Dezembro 2025
+
+## 📁 Estrutura do Projeto
+
+```
+Refatoracao-de-codigo-legado/
+│
+├── src/
+│   ├── js-jest/                 # Código ORIGINAL
+│   └── js-refactored/           # Código REFATORADO (IA)
+│       ├── package.json
+│       ├── stryker.conf.json
+│       ├── .eslintrc.json
+│       └── audit.ps1            # Script de Auditoria
+│
+├── docs/
+│   ├── ANALISE-TEST-SMELLS.md
+│   ├── DOCUMENTACAO-PROMPTS.md
+│   ├── LOG-AVALIACAO-PARES.md
+│   └── ROTEIRO-VIDEO.md
+│
+├── GUIA-AUDITORIA-QUALIDADE.md  # GUIA PRINCIPAL
+└── README.md
+```
+
+## 🚀 Quick Start
+
+```powershell
+# 1. Navegar para o projeto
+cd "src\js-refactored"
+
+# 2. Instalar dependências
+npm install
+
+# 3. Executar auditoria automatizada
+.\audit.ps1
+```
+
+## 📊 Ferramentas de Auditoria
+
+### Comandos Principais
+
+```powershell
+npm test                    # Testes unitários
+npm run test:coverage       # Cobertura de código
+npm run test:mutation       # Teste de mutação (Stryker)
+npm run lint                # Análise estática (ESLint)
+npm run audit:all           # Auditoria completa
+```
+
+## 📖 Documentação
+
+- **[GUIA-AUDITORIA-QUALIDADE.md](GUIA-AUDITORIA-QUALIDADE.md)** - Guia completo
+- **[docs/ROTEIRO-VIDEO.md](docs/ROTEIRO-VIDEO.md)** - Como criar o vídeo
+- **[docs/ANALISE-TEST-SMELLS.md](docs/ANALISE-TEST-SMELLS.md)** - Análise de qualidade
+- **[docs/DOCUMENTACAO-PROMPTS.md](docs/DOCUMENTACAO-PROMPTS.md)** - Prompts utilizados
+
+## 🎯 Objetivos
+
+1. ✅ Engenharia de Prompt para LLMs
+2. ✅ Auditoria de Código e Test Smells
+3. ✅ Métricas Avançadas (Mutação, Cobertura)
+4. ✅ Pensamento Crítico sobre IA
+5. ✅ Comunicação Técnica
+
+## 👥 Grupo
+
+**Integrantes:** [PREENCHER]  
+**Stack:** JavaScript + [LLM]  
+**Link do Vídeo:** [PREENCHER]
+
+---
+
+## Visão Geral Original
 
 Este projeto integra o desafio AI Quality Audit, uma atividade cujo objetivo é testar, analisar e auditar código gerado por modelos de linguagem. A proposta consiste em orientar uma IA para criar testes, refatorar o código legado Gilded Rose e depois realizar uma auditoria técnica rigorosa para validar a qualidade do resultado utilizando ferramentas e métricas profissionais.
 

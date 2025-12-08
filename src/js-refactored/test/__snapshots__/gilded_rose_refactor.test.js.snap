@@ -1,0 +1,31 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Gilded Rose Integration Tests should maintain behavior over 30 days (approval test) 1`] = `
+[
+  {
+    "name": "Normal Item",
+    "quality": 19,
+    "sellIn": 9,
+  },
+  {
+    "name": "Aged Brie",
+    "quality": 1,
+    "sellIn": 1,
+  },
+  {
+    "name": "Sulfuras, Hand of Ragnaros",
+    "quality": 80,
+    "sellIn": 0,
+  },
+  {
+    "name": "Backstage passes to a TAFKAL80ETC concert",
+    "quality": 21,
+    "sellIn": 14,
+  },
+  {
+    "name": "Conjured Mana Cake",
+    "quality": 4,
+    "sellIn": 2,
+  },
+]
+`;
